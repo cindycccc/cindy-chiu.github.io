@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cindy Chiu | AWS Logistics & Operations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0d0d0d; color: #e6e6e6; scroll-behavior: smooth; }
+        .gradient-text { background: linear-gradient(90deg, #00a8e1, #ffffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card { background: #1a1a1a; border: 1px solid #333; transition: all 0.3s ease; }
+        .card:hover { border-color: #00a8e1; transform: translateY(-5px); }
+        .rabbit-glow { filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.4)); }
+    </style>
+</head>
+<body class="leading-relaxed tracking-wide">
+
+    <header class="min-h-screen flex flex-col justify-center px-8 md:px-24">
+        <div class="mb-6 text-6xl md:text-8xl rabbit-glow">🐰</div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 text-white">I'm <span class="gradient-text">Cindy Chiu</span></h1>
+        <p class="text-xl md:text-2xl text-gray-400 mb-8 max-w-2xl font-light">
+            Working within <span class="text-white font-semibold">AWS Logistics</span>, focusing on supply chain coordination and efficiency. 
+            I ensure back-end stability so that global infrastructure can scale seamlessly.
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="bg-white text-black px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition">實戰專案</a>
+            <a href="https://linkedin.com/in/cindy-chiu-logistics/" target="_blank" class="border border-gray-600 px-8 py-3 rounded-full hover:border-blue-400 hover:text-blue-400 transition">LinkedIn</a>
+            <button onclick="handleEmailContact()" class="border border-gray-600 px-8 py-3 rounded-full hover:border-blue-400 hover:text-blue-400 transition cursor-pointer">Email Me</button>
+        </div>
+    </header>
+
+    <section id="projects" class="py-24 px-8 md:px-24 bg-[#111]">
+        <h2 class="text-3xl font-bold mb-12 text-gray-500 uppercase tracking-widest">Current Impact</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="p-8 card rounded-3xl">
+                <span class="text-blue-400 text-sm font-mono mb-2 block">Operations Management</span>
+                <h3 class="text-2xl font-bold mb-4">🔧 工程工具盤點與採購協調</h3>
+                <p class="text-gray-400 mb-6">協調工程部門進行大規模工具盤點，精準對接供應鏈需求與採購時程，優化前端與後端的資源配置。</p>
+                <div class="flex gap-2">
+                    <span class="bg-gray-800 text-xs px-3 py-1 rounded-full text-gray-300">Inventory Control</span>
+                    <span class="bg-gray-800 text-xs px-3 py-1 rounded-full text-gray-300">Procurement</span>
+                </div>
+            </div>
+            <div class="p-8 card rounded-3xl">
+                <span class="text-purple-400 text-sm font-mono mb-2 block">Cross-functional Execution</span>
+                <h3 class="text-2xl font-bold mb-4">🌍 跨區域營運流程同步</h3>
+                <p class="text-gray-400 mb-6">在亞太地區物流採購中擔任協調核心，透過數據追蹤與利害關係人管理，確保複雜環境下的執行準確性。</p>
+                <div class="flex gap-2">
+                    <span class="bg-gray-800 text-xs px-3 py-1 rounded-full text-gray-300">Execution</span>
+                    <span class="bg-gray-800 text-xs px-3 py-1 rounded-full text-gray-300">Stakeholder Alignment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-8 md:px-24 border-t border-gray-900">
+        <h2 class="text-3xl font-bold mb-12 text-gray-500 uppercase tracking-widest text-center">Get in Touch</h2>
+        <div class="max-w-2xl mx-auto space-y-6">
+            <div class="flex justify-between items-center p-6 bg-[#1a1a1a] rounded-2xl border border-gray-800">
+                <span class="text-gray-400 font-light">Email (Security Protected)</span>
+                <button onclick="handleEmailContact()" class="text-blue-400 hover:underline cursor-pointer" id="display-email">點擊顯示並聯繫</button>
+            </div>
+            <div class="flex justify-between items-center p-6 bg-[#1a1a1a] rounded-2xl border border-gray-800">
+                <span class="text-gray-400 font-light">LinkedIn</span>
+                <a href="https://linkedin.com/in/cindy-chiu-logistics/" target="_blank" class="text-blue-400 hover:underline">Cindy Chiu</a>
+            </div>
+            <div class="flex justify-between items-center p-6 bg-[#1a1a1a] rounded-2xl border border-gray-800">
+                <span class="text-gray-400 font-light">Location</span>
+                <span class="text-white">Taiwan</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-8 md:px-24 text-center">
+        <p class="text-gray-500 text-sm">A calm and agile problem-solver in tech jungle. 🐰</p>
+    </footer>
+
+    <script>
+        function handleEmailContact() {
+            // 這裡請填入妳的 Email 帳號與網域，機器人掃不到
+            const user = "c91101253";      // 請把 your.email 改成妳的帳號名
+            const domain = "gmail.com";   // 請把 example.com 改成妳的網域 (如 gmail.com)
+            const fullAddress = user + "@" + domain;
+            
+            // 點擊後顯示在按鈕上
+            const btn = document.getElementById('display-email');
+            if (btn) btn.innerText = fullAddress;
+            
+            // 觸發郵件客戶端
+            window.location.href = "mailto:" + fullAddress;
+        }
+    </script>
+
+</body>
+</html>
